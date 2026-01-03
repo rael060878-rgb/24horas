@@ -1,0 +1,7 @@
+{
+  "name": "Psicólogo Digital 24h",
+  "description": "Uma plataforma SaaS de suporte emocional especializado em Ansiedade, TOC e Síndrome do Pânico, com modo de crise imediato e gamificação terapêutica.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
